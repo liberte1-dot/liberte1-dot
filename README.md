@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm ALIX a junior data scientist with a passion for Agentic AI and FullStack development.</h1>
-<h3 align="center">TECH STACK : Python | FastAPI | Django + Django REST Framework | REACT | MYSQL | PostgreSql. Open to work in freelance and in remote</h3>
+<h1 align="center">Hi 👋, I'm ALIX a junior data scientist with a passion for Agentic AI and FullStack development. Open to work in freelance and in remote</h1>
+<h3 align="center">Python | FastAPI | Django | Django REST Framework| MYSQL | PostgreSql |</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=liberte1-dot&label=Profile%20views&color=0e75b6&style=flat" alt="liberte1-dot" /> </p>
 
